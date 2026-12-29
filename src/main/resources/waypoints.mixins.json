@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.waypoints.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "KeyboardMixin", "MouseMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
